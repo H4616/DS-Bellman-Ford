@@ -1,0 +1,27 @@
+id,nama,lokasi
+A,Gudang A,Jakarta Pusat
+B,Gudang B,Jakarta Barat
+C,Gudang C,Jakarta Selatan
+D,Gudang D,Jakarta Timur
+E,Gudang E,Jakarta Utara
+F,Gudang F,Serang
+G,Gudang G,Tangerang
+H,Gudang H,Tangerang Selatan
+I,Gudang I,Bandung
+J,Gudang J,Bandung
+K,Gudang K,Bekasi
+L,Gudang L,Bogor
+M,Gudang M,Depok
+N,Gudang N,Cirebon
+O,Gudang O,Banyumas (Purwokerto)
+P,Gudang P,Semarang
+Q,Gudang Q,Kudus
+R,Gudang R,Surakarta (Solo)
+S,Gudang S,Sleman
+T,Gudang T,Yogyakarta
+U,Gudang U,Bantul
+V,Gudang V,Surabaya
+W,Gudang W,Sidoarjo
+X,Gudang X,Malang
+Y,Gudang Y,Jember
+Z,Gudang Z,Banyuwangi
